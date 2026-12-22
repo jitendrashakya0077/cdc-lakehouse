@@ -56,6 +56,28 @@ a time, then rebuilds everything from bronze and compares the two states.
 replay idempotency, out-of-order batches, rebuild equivalence, gold behaviour,
 and the CLI exit codes.
 
+## Added project examples
+
+Two independent local DuckDB examples are included under `projects/`. They use
+synthetic data only and do not require cloud accounts or API credentials:
+
+- [Food-delivery analytics and review intelligence](projects/zomato-ai-analytics/README.md)
+  builds raw, clean, and gold tables, daily city/SLA metrics, and deterministic
+  keyword-based review labels (a heuristic, not an LLM).
+- [Regional video-trending analytics](projects/youtube-trending-analytics/README.md)
+  validates regional video metrics and category mappings, then builds regional
+  and category aggregates with zero-safe engagement rates.
+
+These are original adaptations inspired by the linked upstream project concepts.
+The upstream repositories list no license; no upstream code, prose, assets, or
+data were copied. Each project README includes attribution, limitations, and
+standalone run/test instructions. Run their tests with:
+
+```bash
+python3 -m unittest discover -s projects/zomato-ai-analytics/tests -v
+pytest -q projects/youtube-trending-analytics/tests
+```
+
 ## Design decisions and what each one costs
 
 ### Bronze is append-only and dumb

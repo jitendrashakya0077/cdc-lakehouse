@@ -1,0 +1,19 @@
+order_id,order_ts,city,restaurant,order_value,promised_delivery_min,actual_delivery_min,status
+O1001,2025-02-01 11:20:00,Mumbai,Harbor Bowl,420.00,35,30,delivered
+O1002,2025-02-01 12:05:00,Mumbai,Green Tiffin,260.00,30,38,delivered
+O1003,2025-02-01 12:40:00,Delhi,Juniper Kitchen,580.00,40,36,delivered
+O1004,2025-02-01 13:10:00,Pune,Monsoon Meals,310.00,35,32,delivered
+O1005,2025-02-01 14:00:00,Delhi,Juniper Kitchen,190.00,25,,cancelled
+O1006,2025-02-02 11:45:00,Mumbai,Harbor Bowl,150.00,25,22,delivered
+O1007,2025-02-02 12:15:00,Pune,Monsoon Meals,720.00,45,50,delivered
+O1008,2025-02-02 12:55:00,Delhi,Little Cardamom,330.00,30,28,delivered
+O1009,2025-02-02 13:30:00,Mumbai,Green Tiffin,390.00,35,34,delivered
+O1010,2025-02-02 14:20:00,Pune,Monsoon Meals,280.00,30,27,delivered
+O1011,2025-02-03 11:10:00,Delhi,Juniper Kitchen,460.00,40,42,delivered
+O1012,2025-02-03 11:55:00,Mumbai,Harbor Bowl,215.00,25,26,delivered
+O1013,2025-02-03 12:35:00,Pune,Spice Parcel,540.00,40,39,delivered
+O1014,2025-02-03 13:05:00,Mumbai,Green Tiffin,675.00,45,41,delivered
+O1015,2025-02-03 13:50:00,Delhi,Little Cardamom,250.00,30,24,delivered
+O1016,2025-02-04 11:25:00,Pune,Spice Parcel,180.00,25,20,delivered
+O1017,2025-02-04 12:10:00,Delhi,Juniper Kitchen,820.00,50,55,delivered
+O1018,2025-02-04 12:45:00,Mumbai,Harbor Bowl,120.00,25,,cancelled

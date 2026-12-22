@@ -1,0 +1,7 @@
+trending_date,region,video_id,title,category_id,views,likes,comments
+2026-01-01,US,vid-syn-001,Paper Rocket Lab,science,1000,80,10
+2026-01-01,US,vid-syn-002,Kitchen Timer Tango,howto,500,25,5
+2026-01-01,CA,vid-syn-003,Cloud Shapes,science,0,0,0
+2026-01-02,US,vid-syn-001,Paper Rocket Lab,science,1200,96,12
+2026-01-02,CA,vid-syn-004,Weekend Sketchbook,arts,700,49,7
+2026-01-02,CA,vid-syn-005,Quiet Desk Reset,howto,300,15,3

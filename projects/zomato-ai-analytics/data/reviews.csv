@@ -1,0 +1,16 @@
+review_id,order_id,review_ts,rating,review_text
+R2001,O1001,2025-02-01 13:00:00,5,Delicious fresh meal and friendly service
+R2002,O1002,2025-02-01 13:10:00,2,Tasty food but delivery was late
+R2003,O1003,2025-02-01 13:25:00,5,Great portion and excellent flavor
+R2004,O1004,2025-02-01 13:40:00,4,Food was good and arrived fast
+R2005,O1006,2025-02-02 12:15:00,5,Fresh and delicious lunch
+R2006,O1007,2025-02-02 13:20:00,2,Delivery was slow and food arrived cold
+R2007,O1008,2025-02-02 13:35:00,4,Polite rider and tasty meal
+R2008,O1009,2025-02-02 14:00:00,3,The meal was okay
+R2009,O1010,2025-02-02 14:50:00,5,Good value and delicious food
+R2010,O1011,2025-02-03 12:00:00,2,Food was bland and delivery was late
+R2011,O1012,2025-02-03 12:40:00,3,"Average meal, nothing special"
+R2012,O1013,2025-02-03 13:25:00,5,Excellent fresh food and great value
+R2013,O1014,2025-02-03 14:00:00,4,Tasty food and quick delivery
+R2014,O1015,2025-02-03 14:30:00,1,Cold food and rude support
+R2015,O1017,2025-02-04 13:15:00,2,Expensive meal and slow delivery
